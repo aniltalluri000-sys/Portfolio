@@ -37,7 +37,7 @@
         </button>
         <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
           <a href="#about">About</a>
-          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#toolkit">Toolkit</a>
@@ -55,7 +55,7 @@
             <h1>Finding the gap<br>before <span>attackers<br class="desktop-break"> do.</span></h1>
             <p class="hero-intro">I am TALLURI ANIL BABU, a cybersecurity postgraduate with hands-on experience in digital forensics, incident handling, network security, and ethical hacking.</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">→</span></a>
+              <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">→</span></a>
               <a class="button button-secondary" href="resume.html">View resume</a>
             </div>
             <p class="availability"><span></span> Open to cybersecurity opportunities</p>
@@ -147,39 +147,25 @@
         </div>
       </section>
 
-      <section class="section work-section" id="work">
+      <section class="section work-section" id="projects">
         <div class="container">
-          <p class="section-kicker"><span></span> 02 / SELECTED WORK</p>
-          <h2>Learning through<br>realistic scenarios.</h2>
-          <p class="section-intro">Practical work connecting forensic investigation, centralized monitoring, and IOC-driven detection.</p>
+          <p class="section-kicker"><span></span> 02 / PROJECTS</p>
+          <h2>Building tools for<br>detection and evidence.</h2>
+          <p class="section-intro">Personal projects that put IOC-driven threat detection and tamper-evident evidence handling into practice.</p>
           <div class="work-grid">
             <article class="work-card">
-              <p class="card-kicker">01 — PERSONAL PROJECT</p>
+              <p class="card-kicker">01 — PERSONAL PROJECT · SIEM/XDR</p>
               <h3>IOC-Based Threat Detection System</h3>
-              <p>Designed and deployed a Wazuh SIEM/XDR system to identify and respond to security incidents in real time.</p>
-              <p class="card-preview"><strong>In this project</strong> · Connected endpoint monitoring with centralized security visibility and incident response.</p>
-              <div class="card-tags"><span>Wazuh</span><span>SIEM/XDR</span><span>IOC correlation</span></div>
+              <p>Set up Wazuh SIEM/XDR to collect system, network and file-integrity logs in one place, and wrote custom detection rules to match IOCs such as malicious file hashes, IP addresses and domains against log and endpoint data.</p>
+              <p class="card-preview"><strong>In this project</strong> · Centralized log collection, custom IOC rules and focused alerting for incident response.</p>
+              <div class="card-tags"><span>Wazuh</span><span>SIEM/XDR</span><span>IOC correlation</span><span>FIM</span></div>
             </article>
             <article class="work-card">
-              <p class="card-kicker">02 — DETECTION ENGINEERING</p>
-              <h3>Custom IOC Detection Rules</h3>
-              <p>Configured rules to match malicious file hashes, IPs, and domains against log and endpoint data for focused alerting.</p>
-              <p class="card-preview"><strong>Detection focus</strong> · Hashes, IP addresses, and domains matched against available telemetry.</p>
-              <div class="card-tags"><span>Detection rules</span><span>Hashes</span><span>Threat intel</span></div>
-            </article>
-            <article class="work-card">
-              <p class="card-kicker">03 — VISIBILITY</p>
-              <h3>Centralized Security Monitoring</h3>
-              <p>Integrated system, network, and file-integrity logs in Wazuh for centralized visibility and event correlation.</p>
-              <p class="card-preview"><strong>Signals reviewed</strong> · System, network, and file-integrity events brought together for analysis.</p>
-              <div class="card-tags"><span>FIM</span><span>Log analysis</span><span>Correlation</span></div>
-            </article>
-            <article class="work-card">
-              <p class="card-kicker">04 — FORENSICS</p>
-              <h3>Evidence &amp; Incident Documentation</h3>
-              <p>Applied chain-of-custody, evidence preservation, and structured reporting practices during forensic internship work.</p>
-              <p class="card-preview"><strong>Investigation workflow</strong> · Preserve evidence, document handling, and report findings clearly.</p>
-              <div class="card-tags"><span>Autopsy</span><span>FTK Imager</span><span>Reporting</span></div>
+              <p class="card-kicker">02 — PERSONAL PROJECT · DIGITAL FORENSICS</p>
+              <h3>Blockchain Evidence System</h3>
+              <p>Built a Flask web app that records digital evidence with case ID, investigator name and description, and generates a SHA-256 hash for each uploaded file. Hashes are stored in a hash-linked blockchain with searchable metadata in SQLite, and a verify page checks whether a file still matches its stored hash.</p>
+              <p class="card-preview"><strong>In this project</strong> · Tamper-evident evidence records that support chain of custody. <a class="card-link" href="https://github.com/aniltalluri000-sys/blockchain_evidance_system" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></p>
+              <div class="card-tags"><span>Python</span><span>Flask</span><span>SQLite</span><span>SHA-256</span></div>
             </article>
           </div>
         </div>
