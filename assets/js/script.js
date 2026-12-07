@@ -58,15 +58,13 @@ const previewTargets = [
   },
   {
     selector: ".work-card",
-    section: "SELECTED WORK",
+    section: "PROJECT",
     summary: ":scope > p:not(.card-kicker):not(.card-preview)",
     description: ".card-preview",
     details: ".card-tags span",
     highlights: [
-      ["Designed and deployed a Wazuh SIEM/XDR detection system", "Used endpoint and centralized event visibility to support incident review", "Explored real-time detection and response workflows"],
-      ["Created rules for malicious hashes, IP addresses, and domains", "Matched indicators against available log and endpoint data", "Focused on useful signals for investigation"],
-      ["Brought system, network, and file-integrity events together", "Used centralized logs to review related activity", "Applied event correlation to incident analysis"],
-      ["Collected, preserved, and documented evidence", "Followed chain-of-custody practices", "Prepared clear forensic findings for case review"]
+      ["Collected system, network and file-integrity logs in Wazuh SIEM/XDR", "Wrote custom rules matching malicious hashes, IP addresses and domains", "Correlated IOCs against log and endpoint data for focused alerts"],
+      ["Recorded evidence with case ID, investigator name and description", "Generated a SHA-256 hash for every uploaded file", "Stored hashes in a hash-linked blockchain and verified files against them"]
     ]
   },
   {
